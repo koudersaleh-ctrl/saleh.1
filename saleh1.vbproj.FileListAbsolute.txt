@@ -1,0 +1,11 @@
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\bin\Debug\saleh1.exe.config
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\bin\Debug\saleh1.exe
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\bin\Debug\saleh1.pdb
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\bin\Debug\saleh1.xml
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.vbprojResolveAssemblyReference.cache
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.Form1.resources
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.Resources.resources
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.vbproj.GenerateResource.Cache
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.exe
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.xml
+c:\users\lenovo\documents\visual studio 2015\Projects\saleh1\saleh1\obj\Debug\saleh1.pdb
